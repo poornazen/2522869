@@ -1,0 +1,6 @@
+teamId,name,members,animalCategories,skills,equipment,status,maxIncidents,currentWorkload
+T-001,Wing Watchers,Nimal|Kasun,bird,bird handling|climbing,animal carrier|climbing equipment|net,AVAILABLE,2,0
+T-002,Rooftop Rangers,Sanduni|Ruwan|Dilan,bird|mammal,bird handling|mammal handling|climbing,climbing equipment|ladder|animal carrier,AVAILABLE,2,0
+T-003,Scale & Tail,Amaya|Tharindu,reptile,reptile handling,snake tongs|animal carrier|gloves,AVAILABLE,1,0
+T-004,Furry Friends,Ishara|Mohan,mammal,mammal handling,animal carrier|net|first aid kit,AVAILABLE,3,0
+T-005,Night Owls,Pubudu,bird|mammal,bird handling|mammal handling,animal carrier,UNAVAILABLE,1,0

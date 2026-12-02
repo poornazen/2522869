@@ -1,0 +1,3 @@
+incidentId,animalType,condition,location,animalCount,immediateDanger,specialRequirements,reporterContact,status,priority,priorityScore,reportedAt,completedAt,notes,assignedTeamId
+INC-0001,bird,injured,Galle Road Colombo,1,true,animal carrier,0771234567,PENDING_ASSIGNMENT,CRITICAL,89,2026-11-20T09:15:00,,,
+INC-0002,mammal,trapped,"Garden, Kandy",2,false,,0719876543,PENDING_ASSIGNMENT,MEDIUM,48,2026-11-20T10:30:00,,,
