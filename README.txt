@@ -40,6 +40,9 @@ Features:
 Priority levels: 70+ Critical, 50-69 High, 30-49 Medium, below 30 Low.
 Score uses animal condition, immediate danger, number of animals and location risk.
 
+CSV files: lists inside a column are separated by "|".
+Example: skills = bird handling|climbing
+
 Sample data:
 data/teams.csv has 5 teams and data/incidents.csv has 2 incidents, so the menu options can be tried straight away.
 
