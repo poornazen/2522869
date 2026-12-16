@@ -49,6 +49,8 @@ Troubleshooting:
 
 Tests: run wildliferescue.TestRunner. All 23 tests should print PASS.
 
+Known limitations: console interface only; CSV storage suits one running instance.
+
 Sample data:
 data/teams.csv has 5 teams and data/incidents.csv has 2 incidents, so the menu options can be tried straight away.
 
