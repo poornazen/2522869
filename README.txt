@@ -47,6 +47,8 @@ Troubleshooting:
 - If data does not load, run the program from the project folder.
 - If "javac" is not recognised, install a JDK (version 11 or newer).
 
+Tests: run wildliferescue.TestRunner. All 23 tests should print PASS.
+
 Sample data:
 data/teams.csv has 5 teams and data/incidents.csv has 2 incidents, so the menu options can be tried straight away.
 
