@@ -1,3 +1,6 @@
+Urban Wildlife Rescue Coordination System
+A Java console application that records wildlife rescue incidents, ranks them by priority and assigns suitable rescue teams.
+
 Urban Wildlife Rescue Coordination System  -  RGU ID 2522869
 Requires: Java 11 or newer (developed and tested on Java 21)
 
@@ -16,3 +19,12 @@ Folders:
     test/  test runner (23 tests, no external libraries needed)
     data/  incidents.csv, teams.csv (sample data) and rescue_report.txt (created by menu option 8)
     logs/  app.log (created at run time)
+
+Features:
+- Report incidents with automatic priority (Critical, High, Medium, Low)
+- Register rescue teams and match them to incidents
+- Assign teams, update incident status and generate reports
+- CSV file storage, custom exceptions and multithreading
+
+Sample data:
+data/teams.csv has 5 teams and data/incidents.csv has 2 incidents, so the menu options can be tried straight away.
