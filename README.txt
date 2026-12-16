@@ -20,6 +20,12 @@ Folders:
     data/  incidents.csv, teams.csv (sample data) and rescue_report.txt (created by menu option 8)
     logs/  app.log (created at run time)
 
+Project structure:
+    src/   application source code (package wildliferescue)
+    test/  automated test runner
+    data/  CSV data files and the generated report
+    logs/  application log
+
 Features:
 - Report incidents with automatic priority (Critical, High, Medium, Low)
 - Register rescue teams and match them to incidents
