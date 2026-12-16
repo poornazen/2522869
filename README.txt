@@ -28,3 +28,6 @@ Features:
 
 Sample data:
 data/teams.csv has 5 teams and data/incidents.csv has 2 incidents, so the menu options can be tried straight away.
+
+Author: Poorna Methsith Chaminda Senarathna (RGU ID 2522869)
+Module: CM2601 Object Oriented Development
