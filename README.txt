@@ -26,6 +26,11 @@ Project structure:
     data/  CSV data files and the generated report
     logs/  application log
 
+Menu options:
+    1 Report incident, 2 List incidents, 3 View incident, 4 Register team,
+    5 List teams, 6 Search and assign team, 7 Update status,
+    8 Generate report, 9 Concurrency demo, 0 Exit
+
 Features:
 - Report incidents with automatic priority (Critical, High, Medium, Low)
 - Register rescue teams and match them to incidents
